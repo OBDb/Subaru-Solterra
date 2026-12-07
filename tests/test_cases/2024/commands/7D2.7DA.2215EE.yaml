@@ -2,7 +2,7 @@ command_id: 7D2.7DA.2215EE
 test_cases:
 - expected_values:
     SOLTERRA_12V_V: 12.5917
-  response: 7DA056215EE28EE
+  response: 7DA056215EE28E6
 - expected_values:
     SOLTERRA_12V_V: 12.5917
   response: 7DA056215EE28FE
@@ -11,4 +11,4 @@ test_cases:
   response: 7DA056215EE2900
 - expected_values:
     SOLTERRA_12V_V: 14.47858
-  response: 7DA056215EE2E06
+  response: 7DA056215EE2E00
