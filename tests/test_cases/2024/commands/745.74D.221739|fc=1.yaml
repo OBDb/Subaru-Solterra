@@ -4,5 +4,5 @@ test_cases:
     SOLTERRA_HVBAT_SOC_DISPLAY: 21
   response: 74D0462173915
 - expected_values:
-    SOLTERRA_HVBAT_SOC_DISPLAY: 80
-  response: 74D0462173950
+    SOLTERRA_HVBAT_SOC_DISPLAY: 85
+  response: 74D0462173955
