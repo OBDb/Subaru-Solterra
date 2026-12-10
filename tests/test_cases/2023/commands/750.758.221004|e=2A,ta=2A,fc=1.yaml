@@ -1,6 +1,11 @@
 command_id: 750.758.221004|e=2A,ta=2A,fc=1
 test_cases:
 - expected_values:
+    SOLTERRA_TT_2: 9
+  response: |-
+    7582A10086210040031
+    7582A21000000000000
+- expected_values:
     SOLTERRA_TT_1: -2
     SOLTERRA_TT_2: -1
     SOLTERRA_TT_3: -2
@@ -8,14 +13,6 @@ test_cases:
   response: |-
     7582A10086210042627
     7582A21262700000000
-- expected_values:
-    SOLTERRA_TT_1: 8
-    SOLTERRA_TT_2: 8
-    SOLTERRA_TT_3: 8
-    SOLTERRA_TT_4: 8
-  response: |-
-    7582A10086210043030
-    7582A21303000000000
 - expected_values:
     SOLTERRA_TT_1: 20
     SOLTERRA_TT_2: 20
