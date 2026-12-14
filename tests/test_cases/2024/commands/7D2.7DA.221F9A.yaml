@@ -1,17 +1,29 @@
 command_id: 7D2.7DA.221F9A
 test_cases:
 - expected_values:
+    SOLTERRA_HVBAT_C: 114.1
+    SOLTERRA_HVBAT_V: 341
+  response: |-
+    7DA1009621F9A0E0055
+    7DA2140047500000000
+- expected_values:
+    SOLTERRA_HVBAT_C: 153.6
+    SOLTERRA_HVBAT_V: 341
+  response: |-
+    7DA1009621F9A0E0055
+    7DA2140060000000000
+- expected_values:
     SOLTERRA_HVBAT_C: 185.8
     SOLTERRA_HVBAT_V: 343
   response: |-
     7DA1009621F9A0E0055
     7DA21C0074200000000
 - expected_values:
-    SOLTERRA_HVBAT_C: 134.6
+    SOLTERRA_HVBAT_C: 102
     SOLTERRA_HVBAT_V: 344
   response: |-
     7DA1009621F9A0E0056
-    7DA2100054200000000
+    7DA210003FC00000000
 - expected_values:
     SOLTERRA_HVBAT_C: 81.5
     SOLTERRA_HVBAT_V: 345
@@ -30,12 +42,6 @@ test_cases:
   response: |-
     7DA1009621F9A0E0057
     7DA2180000900000000
-- expected_values:
-    SOLTERRA_HVBAT_C: 6.4
-    SOLTERRA_HVBAT_V: 352
-  response: |-
-    7DA1009621F9A0E0058
-    7DA2100004000000000
 - expected_values:
     SOLTERRA_HVBAT_C: -86.7
     SOLTERRA_HVBAT_V: 396
