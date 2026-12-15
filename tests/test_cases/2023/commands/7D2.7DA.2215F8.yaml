@@ -1,6 +1,9 @@
 command_id: 7D2.7DA.2215F8
 test_cases:
 - expected_values:
+    SOLTERRA_12V_T: 10
+  response: 7DA056215F801F4
+- expected_values:
     SOLTERRA_12V_T: 11.8
   response: 7DA056215F80206
 - expected_values:

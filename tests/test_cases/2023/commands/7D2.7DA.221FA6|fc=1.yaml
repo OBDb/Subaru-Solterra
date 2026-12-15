@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     SOLTERRA_ODO_1FA6: 69274.6
   response: 7DA07621FA6000A920A
+- expected_values:
+    SOLTERRA_ODO_1FA6: 72287.5
+  response: 7DA07621FA6000B07BB

@@ -4,6 +4,9 @@ test_cases:
     SOLTERRA_HVBAT_SOC: 61.17647
   response: 7DA04621F5B9C
 - expected_values:
+    SOLTERRA_HVBAT_SOC: 65.09804
+  response: 7DA04621F5BA6
+- expected_values:
     SOLTERRA_HVBAT_SOC: 75.29412
   response: 7DA04621F5BC0
 - expected_values:

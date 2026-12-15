@@ -7,6 +7,9 @@ test_cases:
     SOLTERRA_HEATER_RAW: 3343
   response: 7CC056210860D0F
 - expected_values:
+    SOLTERRA_HEATER_RAW: 4370
+  response: 7CC056210861112
+- expected_values:
     SOLTERRA_HEATER_RAW: 6683
   response: 7CC056210861A1B
 - expected_values:
