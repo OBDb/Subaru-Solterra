@@ -4,6 +4,9 @@ test_cases:
     SOLTERRA_SOC_747: 61.17647
   response: 74F04621F5B9C
 - expected_values:
+    SOLTERRA_SOC_747: 65.09804
+  response: 74F04621F5BA6
+- expected_values:
     SOLTERRA_SOC_747: 75.29412
   response: 74F04621F5BC0
 - expected_values:

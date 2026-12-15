@@ -1,11 +1,8 @@
 command_id: 7C4.7CC.221002|fc=1
 test_cases:
 - expected_values:
-    SOLTERRA_AAT_7C4: 15.99
-  response: 7CC05621002063F
-- expected_values:
-    SOLTERRA_AAT_7C4: 17.72
-  response: 7CC0562100206EC
+    SOLTERRA_AAT_7C4: 5.09
+  response: 7CC0562100201FD
 - expected_values:
     SOLTERRA_AAT_7C4: 18.01
   response: 7CC056210020709

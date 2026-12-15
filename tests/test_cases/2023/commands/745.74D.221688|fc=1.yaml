@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SOLTERRA_CHG_OUTCOME: 33
   response: 74D0462168821
+- expected_values:
+    SOLTERRA_CHG_OUTCOME: 38
+  response: 74D0462168826

@@ -4,6 +4,9 @@ test_cases:
     SOLTERRA_INVRT_COOLANT_T: 6
   response: 7DA046210B22E
 - expected_values:
+    SOLTERRA_INVRT_COOLANT_T: 7
+  response: 7DA046210B22F
+- expected_values:
     SOLTERRA_INVRT_COOLANT_T: 18
   response: 7DA046210B23A
 - expected_values:
