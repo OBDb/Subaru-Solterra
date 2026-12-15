@@ -6,3 +6,8 @@ test_cases:
 - expected_values:
     SOLTERRA_VSS: 129
   response: 7DA04621F0D81
+- expected_values:
+    SOLTERRA_VSS: 12
+  response: |-
+    7DA04621F5BD2
+    7DA04621F0D0C
