@@ -1,6 +1,10 @@
 command_id: 7D2.7DA.221F9A
 test_cases:
 - expected_values:
+    SOLTERRA_HVBAT_C: 2
+    SOLTERRA_HVBAT_V: 388
+  response: "7DA 10 09 62 1F 9A 0E 00 61 \n7DA 21 00 00 14 00 00 00 00 "
+- expected_values:
     SOLTERRA_HVBAT_C: 114.1
     SOLTERRA_HVBAT_V: 341
   response: |-
