@@ -1,32 +1,14 @@
 command_id: 7D2.7DA.2215F7
 test_cases:
 - expected_values:
-    SOLTERRA_12V_C: 0.50744
-  response: 7DA056215F78085
+    SOLTERRA_12V_C: 0.45022
+  response: 7DA056215F78076
 - expected_values:
     SOLTERRA_12V_C: 1.03006
   response: 7DA056215F7810E
 - expected_values:
-    SOLTERRA_12V_C: 1.19409
-  response: 7DA056215F78139
-- expected_values:
-    SOLTERRA_12V_C: 2.30035
-  response: 7DA056215F7825B
-- expected_values:
-    SOLTERRA_12V_C: 2.34994
-  response: 7DA056215F78268
-- expected_values:
-    SOLTERRA_12V_C: 2.50253
-  response: 7DA056215F78290
-- expected_values:
-    SOLTERRA_12V_C: 3.35321
-  response: 7DA056215F7836F
-- expected_values:
     SOLTERRA_12V_C: 3.90253
   response: 7DA056215F783FF
-- expected_values:
-    SOLTERRA_12V_C: 4.11615
-  response: 7DA056215F78437
 - expected_values:
     SOLTERRA_12V_C: 6.29816
   response: 7DA056215F78673

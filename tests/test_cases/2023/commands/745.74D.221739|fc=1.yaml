@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     SOLTERRA_HVBAT_SOC_DISPLAY: 90
   response: 74D046217395A
+- expected_values:
+    SOLTERRA_HVBAT_SOC_DISPLAY: 100
+  response: 74D0462173964

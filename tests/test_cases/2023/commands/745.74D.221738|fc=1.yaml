@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     SOLTERRA_SOC_745: 97
   response: 74D0462173861
+- expected_values:
+    SOLTERRA_SOC_745: 100
+  response: 74D0462173864

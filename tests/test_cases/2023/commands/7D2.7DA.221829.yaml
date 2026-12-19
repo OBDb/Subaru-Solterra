@@ -7,6 +7,9 @@ test_cases:
     SOLTERRA_HVBAT_MAX_T: 15
   response: 7DA056218294100
 - expected_values:
+    SOLTERRA_HVBAT_MAX_T: 19
+  response: 7DA056218294500
+- expected_values:
     SOLTERRA_HVBAT_MAX_T: 22
   response: 7DA056218294800
 - expected_values:
