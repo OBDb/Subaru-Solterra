@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SOLTERRA_CHG_V_TYPE: NONE
   response: 74D0462161C00
+- expected_values:
+    SOLTERRA_CHG_V_TYPE: V200
+  response: 74D0462161C02

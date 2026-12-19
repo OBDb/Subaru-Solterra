@@ -4,5 +4,8 @@ test_cases:
     SOLTERRA_CABIN_T: 18.62
   response: 7CC056210010746
 - expected_values:
+    SOLTERRA_CABIN_T: 19.76
+  response: 7CC0562100107B8
+- expected_values:
     SOLTERRA_CABIN_T: 24.46
   response: 7CC05621001098E

@@ -7,6 +7,9 @@ test_cases:
     SOLTERRA_BRAKE_STROKE: 1
   response: 7B80462104C01
 - expected_values:
+    SOLTERRA_BRAKE_STROKE: 30
+  response: 7B80462104C1E
+- expected_values:
     SOLTERRA_BRAKE_STROKE: 31
   response: 7B80462104C1F
 - expected_values:

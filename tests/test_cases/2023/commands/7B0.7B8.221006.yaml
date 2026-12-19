@@ -7,6 +7,9 @@ test_cases:
     SOLTERRA_MASTER_CYL_TEMP: 12
   response: 7B8056210065C00
 - expected_values:
+    SOLTERRA_MASTER_CYL_TEMP: 19
+  response: 7B8056210066300
+- expected_values:
     SOLTERRA_MASTER_CYL_TEMP: 21
   response: 7B8056210066500
 - expected_values:

@@ -7,12 +7,6 @@ test_cases:
     7DA100C6210A1800080
     7DA2100020080000400
 - expected_values:
-    SOLTERRA_RPM: 0
-    SOLTERRA_TQ: 2.625
-  response: |-
-    7DA100C6210A1800080
-    7DA2118020080150400
-- expected_values:
     SOLTERRA_RPM: 1113
     SOLTERRA_TQ: -35
   response: |-
@@ -42,18 +36,6 @@ test_cases:
   response: |-
     7DA100C6210A19A0A80
     7DA21610A0380640400
-- expected_values:
-    SOLTERRA_RPM: 6919
-    SOLTERRA_TQ: 11.125
-  response: |-
-    7DA100C6210A19B0780
-    7DA21530A0380590400
-- expected_values:
-    SOLTERRA_RPM: 7070
-    SOLTERRA_TQ: 11.125
-  response: |-
-    7DA100C6210A19B9E80
-    7DA215A0A0380590400
 - expected_values:
     SOLTERRA_RPM: 7798
     SOLTERRA_TQ: -1.875

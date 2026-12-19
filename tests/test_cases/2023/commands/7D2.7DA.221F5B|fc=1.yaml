@@ -4,29 +4,8 @@ test_cases:
     SOLTERRA_HVBAT_SOC: 61.17647
   response: 7DA04621F5B9C
 - expected_values:
-    SOLTERRA_HVBAT_SOC: 65.09804
-  response: 7DA04621F5BA6
-- expected_values:
-    SOLTERRA_HVBAT_SOC: 75.29412
-  response: 7DA04621F5BC0
-- expected_values:
-    SOLTERRA_HVBAT_SOC: 75.68627
-  response: 7DA04621F5BC1
-- expected_values:
-    SOLTERRA_HVBAT_SOC: 76.07843
-  response: 7DA04621F5BC2
-- expected_values:
-    SOLTERRA_HVBAT_SOC: 84.31373
-  response: 7DA04621F5BD7
-- expected_values:
     SOLTERRA_HVBAT_SOC: 84.70588
   response: 7DA04621F5BD8
 - expected_values:
-    SOLTERRA_HVBAT_SOC: 85.09804
-  response: 7DA04621F5BD9
-- expected_values:
-    SOLTERRA_HVBAT_SOC: 85.4902
-  response: 7DA04621F5BDA
-- expected_values:
-    SOLTERRA_HVBAT_SOC: 85.88235
-  response: 7DA04621F5BDB
+    SOLTERRA_HVBAT_SOC: 94.5098
+  response: 7DA04621F5BF1

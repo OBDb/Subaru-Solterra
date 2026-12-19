@@ -4,6 +4,9 @@ test_cases:
     SOLTERRA_AAT: 5
   response: 7DA04621F462D
 - expected_values:
+    SOLTERRA_AAT: 8
+  response: 7DA04621F4630
+- expected_values:
     SOLTERRA_AAT: 14
   response: 7DA04621F4636
 - expected_values:
