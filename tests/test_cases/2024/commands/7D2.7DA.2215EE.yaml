@@ -4,6 +4,9 @@ test_cases:
     SOLTERRA_12V_V: 12.5917
   response: '7DA 05 62 15 EE 28 F2 '
 - expected_values:
+    SOLTERRA_12V_V: 13.84962
+  response: '7DA 05 62 15 EE 2C E8 '
+- expected_values:
     SOLTERRA_12V_V: 12.27722
   response: 7DA056215EE2728
 - expected_values:

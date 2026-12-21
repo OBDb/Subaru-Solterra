@@ -1,6 +1,9 @@
 command_id: 745.74D.221739|fc=1
 test_cases:
 - expected_values:
+    SOLTERRA_HVBAT_SOC_DISPLAY: 39
+  response: '74D 04 62 17 39 27 '
+- expected_values:
     SOLTERRA_HVBAT_SOC_DISPLAY: 11
   response: 74D046217390B
 - expected_values:
