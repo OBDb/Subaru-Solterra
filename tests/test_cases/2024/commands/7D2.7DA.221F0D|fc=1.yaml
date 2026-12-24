@@ -1,11 +1,21 @@
 command_id: 7D2.7DA.221F0D|fc=1
 test_cases:
 - expected_values:
+    SOLTERRA_VSS: 13
+  response: |-
+    221F0D
+    7DA04621F0D0D
+- expected_values:
     SOLTERRA_VSS: 0
   response: 7DA04621F0D00
 - expected_values:
     SOLTERRA_VSS: 129
   response: 7DA04621F0D81
+- expected_values:
+    SOLTERRA_VSS: 64
+  response: |-
+    7DA04621F5B8E
+    7DA04621F0D40
 - expected_values:
     SOLTERRA_VSS: 12
   response: |-
