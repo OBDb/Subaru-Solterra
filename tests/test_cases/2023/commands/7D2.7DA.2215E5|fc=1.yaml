@@ -1,6 +1,9 @@
 command_id: 7D2.7DA.2215E5|fc=1
 test_cases:
 - expected_values:
+    SOLTERRA_12V_CAP: 32
+  response: 7DA046215E540
+- expected_values:
     SOLTERRA_12V_CAP: 32.5
   response: 7DA046215E541
 - expected_values:
