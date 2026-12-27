@@ -37,6 +37,14 @@ test_cases:
     7582A10086210042929
     7582A21000000000000
 - expected_values:
+    SOLTERRA_TT_1: 7
+    SOLTERRA_TT_2: 8
+    SOLTERRA_TT_3: 7
+    SOLTERRA_TT_4: 8
+  response: |-
+    7582A10086210042F30
+    7582A212F3000000000
+- expected_values:
     SOLTERRA_TT_1: 20
     SOLTERRA_TT_2: 22
     SOLTERRA_TT_3: 21
