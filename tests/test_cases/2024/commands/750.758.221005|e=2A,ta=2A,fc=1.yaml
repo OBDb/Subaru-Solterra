@@ -1,6 +1,13 @@
 command_id: 750.758.221005|e=2A,ta=2A,fc=1
 test_cases:
 - expected_values:
+    SOLTERRA_TP_1: 39.39394
+    SOLTERRA_TP_2: 41.09091
+    SOLTERRA_TP_3: 39.63636
+    SOLTERRA_TP_4: 39.39394
+  response: "758 2A 10 0D 62 10 05 00 BA \n758 2A 21 00 C1 00 BB 00 BA \n758 2A 22
+    00 00 00 00 00 00 "
+- expected_values:
     SOLTERRA_TP_1: null
     SOLTERRA_TP_2: null
     SOLTERRA_TP_3: null
