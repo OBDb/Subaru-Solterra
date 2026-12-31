@@ -6,3 +6,8 @@ test_cases:
 - expected_values:
     SOLTERRA_DRIVE_MODE: ECO
   response: 7DA0462100406
+- expected_values:
+    SOLTERRA_DRIVE_MODE: ECO
+  response: |-
+    7DA04621F5B2F
+    7DA0462100406
